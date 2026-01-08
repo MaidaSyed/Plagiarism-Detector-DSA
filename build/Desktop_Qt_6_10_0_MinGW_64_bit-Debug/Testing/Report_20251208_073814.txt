@@ -1,0 +1,23 @@
+====================================
+📋  DETAILED PLAGIARISM REPORT
+====================================
+
+🗂  File 1:       File1.pdf
+🗂  File 2:       File2.pdf
+🕓 Generated on: 08 Dec 2025, 07:38:14
+
+📊  STATISTICS
+------------------------------------------------------
+   🔹 Total Lines:         3
+   🔹 Exact Matches:       0
+   🔹 Partial Matches:     0
+   🔹 Different Lines:     3
+   🔹 Avg Word Similarity: 25.00%
+
+------------------------------------------------------
+🎯  FINAL SCORE: 0.00%
+📝  CONCLUSION:  Low/No plagiarism.
+====================================
+
+---- HIGHLIGHTED HTML (rendered in UI) ----
+<div style='background-color:#C1E1C1; color:green;'>[UNIQUE] operatingsystemsmanagehardwareandsoftwareresourcesefficiently.</div><div style='background-color:#C1E1C1; color:green;'>[UNIQUE] thecentralprocessingunitexecutesinstructionsusingafetch-decode-executecycle.</div><div style='background-color:#C1E1C1; color:green;'>[UNIQUE] virtualmemoryallowsthecomputertocompensateforphysicalmemoryshortages.</div>

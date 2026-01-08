@@ -1,0 +1,23 @@
+====================================
+📋  DETAILED PLAGIARISM REPORT
+====================================
+
+🗂  File 1:       Untitled1.cpp
+🗂  File 2:       Untitled2.cpp
+🕓 Generated on: 08 Dec 2025, 09:41:29
+
+📊  STATISTICS
+------------------------------------------------------
+   🔹 Total Lines:         18
+   🔹 Exact Matches:       15
+   🔹 Partial Matches:     0
+   🔹 Different Lines:     3
+   🔹 Avg Word Similarity: 42.86%
+
+------------------------------------------------------
+🎯  FINAL SCORE: 83.33%
+📝  CONCLUSION:  High plagiarism detected!
+====================================
+
+---- HIGHLIGHTED HTML (rendered in UI) ----
+<div style='background-color:#ffcccc; color:#b30000;'>[EXACT] bool VAR</div><div style='background-color:#ffcccc; color:#b30000;'>[EXACT] for (int VAR =NUM</div><div style='background-color:#ffcccc; color:#b30000;'>[EXACT] VAR <VAR -NUM</div><div style='background-color:#ffcccc; color:#b30000;'>[EXACT] VAR ++){VAR =false</div><div style='background-color:#ffcccc; color:#b30000;'>[EXACT] VAR <VAR -VAR -NUM</div><div style='background-color:#C1E1C1; color:green;'>[UNIQUE] VAR ++){if (VAR [VAR ]>VAR [VAR +NUM ]){VAR (VAR [VAR ],VAR [VAR +NUM ])</div><div style='background-color:#ffcccc; color:#b30000;'>[EXACT] VAR =true</div><div style='background-color:#C1E1C1; color:green;'>[UNIQUE] }}</div><div style='background-color:#C1E1C1; color:green;'>[UNIQUE] }}int main (){VAR <int >VAR ={NUM ,NUM ,NUM ,NUM ,NUM ,NUM ,NUM }</div><div style='background-color:#ffcccc; color:#b30000;'>[EXACT] cout << STR</div><div style='background-color:#ffcccc; color:#b30000;'>[EXACT] for (int VAR :VAR )cout <<VAR << STR</div><div style='background-color:#ffcccc; color:#b30000;'>[EXACT] cout <<endl</div><div style='background-color:#ffcccc; color:#b30000;'>[EXACT] VAR (VAR )</div><div style='background-color:#ffcccc; color:#b30000;'>[EXACT] cout << STR</div><div style='background-color:#ffcccc; color:#b30000;'>[EXACT] for (int VAR :VAR )cout <<VAR << STR</div><div style='background-color:#ffcccc; color:#b30000;'>[EXACT] cout <<endl</div><div style='background-color:#ffcccc; color:#b30000;'>[EXACT] return NUM</div><div style='background-color:#ffcccc; color:#b30000;'>[EXACT] }</div>

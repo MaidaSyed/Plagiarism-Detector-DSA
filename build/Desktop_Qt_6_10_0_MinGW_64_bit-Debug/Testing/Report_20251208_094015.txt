@@ -1,0 +1,23 @@
+====================================
+📋  DETAILED PLAGIARISM REPORT
+====================================
+
+🗂  File 1:       Source.txt
+🗂  File 2:       Suspect.txt
+🕓 Generated on: 08 Dec 2025, 09:40:15
+
+📊  STATISTICS
+------------------------------------------------------
+   🔹 Total Lines:         11
+   🔹 Exact Matches:       8
+   🔹 Partial Matches:     0
+   🔹 Different Lines:     3
+   🔹 Avg Word Similarity: 80.00%
+
+------------------------------------------------------
+🎯  FINAL SCORE: 72.73%
+📝  CONCLUSION:  Moderate plagiarism.
+====================================
+
+---- HIGHLIGHTED HTML (rendered in UI) ----
+<div style='background-color:#ffcccc; color:#b30000;'>[EXACT] thestudyofhistoryprovidesawindowintothepast,allowingustounderstandthecomplextapestryofhumaneventsthathaveshapedthemodernworld.</div><div style='background-color:#ffcccc; color:#b30000;'>[EXACT] fromtheriseandfallofancientcivilizationstothetechnologicalrevolutionsofthe21stcentury,everyeraholdslessonsvaluableforcontemporarysociety.</div><div style='background-color:#ffcccc; color:#b30000;'>[EXACT] historiansrelyonavarietyofsources,includingwrittenrecords,artifacts,andoraltraditions,toreconstructnarrativesofbygonetimes.</div><div style='background-color:#ffcccc; color:#b30000;'>[EXACT] however,historyisnotmerelyacollectionoffacts;itisaninterpretivedisciplinewherescholarsdebatecauses,effects,andmeanings.</div><div style='background-color:#ffcccc; color:#b30000;'>[EXACT] forinstance,thecausesofworldwariarestillanalyzedfrompolitical,economic,andsocialperspectives,revealinghowintertwinedglobalallianceswere.</div><div style='background-color:#ffcccc; color:#b30000;'>[EXACT] furthermore,theindustrialrevolutionmarksaturningpointinhumanhistory,shiftingeconomiesfromagrarianbasestoindustrialpowerhouses.</div><div style='background-color:#ffcccc; color:#b30000;'>[EXACT] thistransitionbroughtaboutsignificanturbanization,changesinsocialstructures,andtheemergenceofnewpoliticalideologies.</div><div style='background-color:#ffcccc; color:#b30000;'>[EXACT] whileitspurredtechnologicaladvancementandincreasedproductioncapacities,italsointroducedchallengessuchaslaborexploitationandenvironmentaldegradation.</div><div style='background-color:#C1E1C1; color:green;'>[UNIQUE] understandingthesehistoricalshiftshelpsusnavigatecurrentissueslikethedigitalrevolutionandclimatechange.</div><div style='background-color:#C1E1C1; color:green;'>[UNIQUE] byanalyzingthemistakesandtriumphsofourancestors,wecanmakemoreinformeddecisionsforthefuture.</div><div style='background-color:#C1E1C1; color:green;'>[UNIQUE] thus,historyisnotdead;itisaliving,breathingguidetothefutureofhumanity.</div>
